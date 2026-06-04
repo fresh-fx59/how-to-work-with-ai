@@ -5,6 +5,9 @@ This project is intended for my personal interaction with coding agent.
 # some links
 [Superpowers](https://github.com/obra/superpowers) — use it on day by day basis with Claude Code. Brainstorm, PR review, spec writer.
 
+# recipes
+[Claude Code: чиним «not in a git repository» у worktree-агентов](recipes/claude-code-worktree-hooks.md) — фоновый / cron-агент с изоляцией в worktree падает «время от времени»? Хуки `WorktreeCreate` / `WorktreeRemove` в `~/.claude/settings.json` чинят это глобально. Контракт хуков сверен по бинарю Claude Code, скрипты — копипаст.
+
 # highly recommended
 [composio mcp](https://composio.dev/mcp-gateway) - Клод напрямую в Gmail, Slack, Notion, Figma — 500+ сервисов. Дочитал тред клиента → накидал ответ → обновил CRM → поставил напоминание. Один промт.
 
